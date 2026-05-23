@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>b0hd4n</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- MATRIX CANVAS -->
+  <canvas id="matrix"></canvas>
+
+  <!-- SCANLINES OVERLAY -->
+  <div class="scanlines"></div>
+  <div class="vignette"></div>
+
+  <!-- AUDIO ENGINE -->
+  <div id="audio-prompt">
+    <span class="blink">[</span> PRESS TO ENTER <span class="blink">]</span>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div id="main" class="hidden">
+
+    <header>
+      <div class="glitch-wrapper">
+        <h1 class="glitch" data-text="b0hd4n">b0hd4n</h1>
+      </div>
+      <p class="tagline">// <span id="typewriter"></span><span class="cursor">_</span></p>
+    </header>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills-section">
+      <h2 class="section-title">&gt; skills.exe</h2>
+      <div class="skills-grid">
+        <div class="skill-tag">C++</div>
+        <div class="skill-tag">Python</div>
+        <div class="skill-tag">Shell</div>
+        <div class="skill-tag">HTML</div>
+        <div class="skill-tag dim">// learning more...</div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects-section">
+      <h2 class="section-title">&gt; my_projects</h2>
+      <div id="projects-grid">
+        <div class="project-card add-card" onclick="showAddProject()">
+          <span class="add-icon">+</span>
+          <span>add project</span>
+        </div>
+      </div>
+      <!-- Add project modal -->
+      <div id="add-modal" class="modal hidden">
+        <div class="modal-box">
+          <h3>&gt; new_project.init</h3>
+          <input id="proj-name" type="text" placeholder="project name" />
+          <input id="proj-desc" type="text" placeholder="description" />
+          <input id="proj-link" type="text" placeholder="https://..." />
+          <div class="modal-btns">
+            <button onclick="addProject()">[ CONFIRM ]</button>
+            <button onclick="closeModal()">[ CANCEL ]</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOCIALS -->
+    <section class="section" id="socials-section">
+      <h2 class="section-title">&gt; contact.sh</h2>
+      <div class="socials-grid">
+        <a class="social-link" href="https://discord.com/users/b0hd4nn" target="_blank">
+          <span class="social-icon">◈</span>
+          <span class="social-platform">Discord</span>
+          <span class="social-handle">b0hd4nn</span>
+        </a>
+        <a class="social-link" href="https://instagram.com/bodiiis_" target="_blank">
+          <span class="social-icon">◈</span>
+          <span class="social-platform">Instagram</span>
+          <span class="social-handle">bodiiis_</span>
+        </a>
+        <a class="social-link" href="https://www.youtube.com/@bodasCZ" target="_blank">
+          <span class="social-icon">◈</span>
+          <span class="social-platform">YouTube</span>
+          <span class="social-handle">bodasCZ</span>
+        </a>
+        <a class="social-link" href="https://open.spotify.com/user/31fxvhtkswbsdds2hdzhtisn4gtu" target="_blank">
+          <span class="social-icon">◈</span>
+          <span class="social-platform">Spotify</span>
+          <span class="social-handle">b0hd4n</span>
+        </a>
+        <a class="social-link" href="https://t.me/b0hd4rkk" target="_blank">
+          <span class="social-icon">◈</span>
+          <span class="social-platform">Telegram</span>
+          <span class="social-handle">b0hd4rkk</span>
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      <p>// <span class="green">root@b0hd4n</span>:~$ <span class="blink">▮</span></p>
+    </footer>
+  </div>
+
+  <script src="matrix.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
